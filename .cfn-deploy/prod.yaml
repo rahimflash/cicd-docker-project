@@ -1,0 +1,8 @@
+template-file-path: ./template.yaml
+parameters:
+  Environment: prod
+  BucketNameSuffix: gitsync-demo
+tags:
+  Project: cfn-gitsync-demo
+  Environment: prod
+  ManagedBy: CloudFormation-Git-Sync
